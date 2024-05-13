@@ -1592,7 +1592,11 @@
 		"0x44396448a058c618dabf3dc81e8c7a814ad8de91": {
 			"nonce": "0x0",
 			"balance": "0x14f1c73984bf000",
-			"code": "0x"
+			"code": "0x",
+			"storage": {
+				"0x0": "0x0",
+				"0x1": "0x0"
+			}
 		},
 		"0x44a6999ec971cfca458aff25a808f272f6d492a2": {
 			"nonce": "0x1",
@@ -1740,7 +1744,11 @@
 		"0x4ca82804c2af3e7e9072ddbd64f7e39cf98696e8": {
 			"nonce": "0x0",
 			"balance": "0x162ae8ffe2c03d0",
-			"code": "0x"
+			"code": "0x",
+			"storage": {
+				"0x0": "0x0",
+				"0x1": "0x0"
+			}
 		},
 		"0x4ced394c94d11ff74b8d6d763c4d5238daa6f043": {
 			"nonce": "0x8",
@@ -4259,7 +4267,13 @@
 		"0xa8b1dc83065de5debee430181141d8d3a485533f": {
 			"nonce": "0x0",
 			"balance": "0x0",
-			"code": "0x"
+			"code": "0x",
+			"storage": {
+				"0x0": "0x0",
+				"0x1": "0x0",
+				"0x2": "0x0",
+				"0x3": "0x0"
+			}
 		},
 		"0xaaa7a10a8ee237ea61e8ac46c50a8db8bcc1baaa": {
 			"nonce": "0x1",
@@ -5900,7 +5914,11 @@
 		"0xeb6b8311aeffc9937f7ff4ebab47fb49aeca6051": {
 			"nonce": "0x0",
 			"balance": "0x419981b31b52078",
-			"code": "0x"
+			"code": "0x",
+			"storage": {
+				"0x0": "0x0",
+				"0x1": "0x0"
+			}
 		},
 		"0xeb834ae72b30866af20a6ce5440fa598bfad3a42": {
 			"nonce": "0x1",

@@ -951,7 +951,10 @@
 		"0x33c696a7e500249e50b9184a73943a9e85bb62b6": {
 			"nonce": "0x0",
 			"balance": "0x0",
-			"code": "0x"
+			"code": "0x",
+			"storage": {
+				"0x0": "0x0"
+			}
 		},
 		"0x34c267694ed0829f777ab830841f6664ff77e1e0": {
 			"nonce": "0x1",
