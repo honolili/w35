@@ -2,7 +2,7 @@
 	"accounts": {
 		"0x0000000000000000000000000000000000000000": {
 			"nonce": "0x0",
-			"balance": "0x2d34e0decbe79293ca5",
+			"balance": "0x2d4df65069095449d6f",
 			"code": "0x"
 		},
 		"0x0000000000000000000000000000000000000001": {
@@ -2589,7 +2589,10 @@
 		"0xd3d67d7e406b56bf0c2ecd65cbbd78bef698e0db": {
 			"nonce": "0x0",
 			"balance": "0x0",
-			"code": "0x"
+			"code": "0x",
+			"storage": {
+				"0x0": "0x0"
+			}
 		},
 		"0xd46557dcd77c874ef7e516af6f26e6e79c831a8e": {
 			"nonce": "0x1",
